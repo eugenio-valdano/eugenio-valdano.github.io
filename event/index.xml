@@ -5,12 +5,22 @@
     <link>https://www.evmodelers.org/event/</link>
       <atom:link href="https://www.evmodelers.org/event/index.xml" rel="self" type="application/rss+xml" />
     <description>News &amp; Events - recent and upcoming</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 14 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 18 Nov 2026 12:00:00 +0000</lastBuildDate>
     <image>
       <url>https://www.evmodelers.org/media/icon_hu01cac6525d55afbbab85fa5aa9513d33_105925_512x512_fill_lanczos_center_3.png</url>
       <title>News &amp; Events - recent and upcoming</title>
       <link>https://www.evmodelers.org/event/</link>
     </image>
+    
+    <item>
+      <title>Boxuan Wang gets his PhD</title>
+      <link>https://www.evmodelers.org/event/2026wangphd/</link>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
+      <guid>https://www.evmodelers.org/event/2026wangphd/</guid>
+      <description>&lt;p&gt;Boxuan successfully defended his PhD in front of a jury composed of Anne Cori, Michael Assaf, Arnaud Fontanet, Hiroshi Nishiura, Pierre-Yves Boëlle, Eugenio Valdano.&lt;/p&gt;
+&lt;p&gt;We are proud of you Boxuan!&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Eugenio&#39;s seminar at Bocconi University</title>
