@@ -5,7 +5,7 @@
     <link>https://www.evmodelers.org/author/eugenio-valdano/</link>
       <atom:link href="https://www.evmodelers.org/author/eugenio-valdano/index.xml" rel="self" type="application/rss+xml" />
     <description>Eugenio Valdano</description>
-    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 18 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://www.evmodelers.org/author/eugenio-valdano/avatar_hufc5ab62cbb37676da369e05749401c87_2054292_270x270_fill_lanczos_center_3.png</url>
       <title>Eugenio Valdano</title>
@@ -13,19 +13,9 @@
     </image>
     
     <item>
-      <title>Boxuan Wang gets his PhD</title>
-      <link>https://www.evmodelers.org/event/2026wangphd/</link>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
-      <guid>https://www.evmodelers.org/event/2026wangphd/</guid>
-      <description>&lt;p&gt;Boxuan successfully defended his PhD in front of a jury composed of Anne Cori, Michael Assaf, Arnaud Fontanet, Hiroshi Nishiura, Pierre-Yves Boëlle, Eugenio Valdano.&lt;/p&gt;
-&lt;p&gt;We are proud of you Boxuan!&lt;/p&gt;
-</description>
-    </item>
-    
-    <item>
       <title>Eugenio Valdano</title>
       <link>https://www.evmodelers.org/author/eugenio-valdano/</link>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://www.evmodelers.org/author/eugenio-valdano/</guid>
       <description>&lt;p&gt;Eugenio is a tenured researcher at the &lt;a href=&#34;https://www.inserm.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;French National Institute of Health and Medical Research (INSERM)&lt;/a&gt;. He is part of the Sorbonne Outbreaks Modeling Center (SUMOC) and the &lt;a href=&#34;https://iplesp.fr/en&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sorbonne Public Health Institute&lt;/a&gt; (formerly IPLESP), attached to &lt;a href=&#34;https://www.inserm.fr/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;INSERM&lt;/a&gt; and the Faculty of Health of &lt;a href=&#34;https://www.sorbonne-universite.fr/en&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Sorbonne Université&lt;/a&gt;, in Paris, France.&lt;/p&gt;
 &lt;p&gt;Eugenio is an infectious disease epidemiologist with a background in theoretical physics. He develops data-rich mathematical models to study how infectious disease spread, in human and animal populations. Patterns of human mobility and mixing influence the likelihood of epidemic outbreaks, drive their evolution, and determine the condition for disease containment and elimination. Eugenio design theoretical models to combine data on human behavior and epidemiological data to understand epidemics, make scenarios, help guide public health interventions.&lt;/p&gt;
@@ -73,18 +63,28 @@
     </item>
     
     <item>
-      <title>Synthetic populations for epidemic, demographic and mobility modeling</title>
-      <link>https://www.evmodelers.org/publication/26torsyn/</link>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.evmodelers.org/publication/26torsyn/</guid>
+      <title>Risk of Ebola Bundibugyo importation and readiness gaps across African countries</title>
+      <link>https://www.evmodelers.org/publication/26fanimp/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.evmodelers.org/publication/26fanimp/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>Importation risk and preparedness priorities across Africa in the 2026 Bundibugyo Ebola outbreak</title>
-      <link>https://www.evmodelers.org/publication/26fanimp/</link>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.evmodelers.org/publication/26fanimp/</guid>
+      <title>Boxuan Wang gets his PhD</title>
+      <link>https://www.evmodelers.org/event/2026wangphd/</link>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
+      <guid>https://www.evmodelers.org/event/2026wangphd/</guid>
+      <description>&lt;p&gt;Boxuan successfully defended his PhD in front of a jury composed of Anne Cori, Michael Assaf, Arnaud Fontanet, Hiroshi Nishiura, Pierre-Yves Boëlle, Eugenio Valdano.&lt;/p&gt;
+&lt;p&gt;We are proud of you Boxuan!&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Synthetic populations for epidemic, demographic and mobility modeling</title>
+      <link>https://www.evmodelers.org/publication/26torsyn/</link>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.evmodelers.org/publication/26torsyn/</guid>
       <description></description>
     </item>
     
